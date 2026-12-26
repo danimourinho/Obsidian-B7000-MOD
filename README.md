@@ -1,5 +1,10 @@
 # Obsidian B7000
 
+> **This fork adds a port for the MOD Dwarf, Duo X and Duo, by HLG Audio Labs, in [`mod/`](mod/).**
+> To install it, upload [`mod/dist/obsidian-b7000.mk`](mod/dist/obsidian-b7000.mk) to the
+> [MOD Online Builder](https://builder.mod.audio/buildroot); [`mod/README.md`](mod/README.md) has the details.
+> Everything else here is Leigh Pierce's [original project](https://github.com/tehguitarist/Obsidian-B7000), unchanged.
+
 ![CI](https://github.com/tehguitarist/Obsidian-B7000/actions/workflows/ci.yml/badge.svg?branch=main)
 [![License](https://img.shields.io/badge/License-AGPLv3-blue.svg)](https://opensource.org/license/agpl-v3)
 [![Downloads](https://img.shields.io/github/downloads/tehguitarist/Obsidian-B7000/total)](https://somsubhra.github.io/github-release-stats/?username=tehguitarist&repository=Obsidian-B7000&page=1&per_page=30)
