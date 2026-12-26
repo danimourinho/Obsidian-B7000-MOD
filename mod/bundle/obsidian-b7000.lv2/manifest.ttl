@@ -1,0 +1,38 @@
+@prefix lv2:  <http://lv2plug.in/ns/lv2core#> .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<urn:mod-cookbook:obsidian-b7000>
+    a lv2:Plugin , lv2:DistortionPlugin ;
+    lv2:binary <obsidian-b7000_dsp.so> ;
+    rdfs:seeAlso <obsidian-b7000.ttl> , <modgui.ttl> .
+
+<urn:mod-cookbook:obsidian-b7000#modern>
+    a pset:Preset ;
+    lv2:appliesTo <urn:mod-cookbook:obsidian-b7000> ;
+    rdfs:label "Modern" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<urn:mod-cookbook:obsidian-b7000#vintage>
+    a pset:Preset ;
+    lv2:appliesTo <urn:mod-cookbook:obsidian-b7000> ;
+    rdfs:label "Vintage" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<urn:mod-cookbook:obsidian-b7000#slap>
+    a pset:Preset ;
+    lv2:appliesTo <urn:mod-cookbook:obsidian-b7000> ;
+    rdfs:label "Slap" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<urn:mod-cookbook:obsidian-b7000#doom>
+    a pset:Preset ;
+    lv2:appliesTo <urn:mod-cookbook:obsidian-b7000> ;
+    rdfs:label "Doom" ;
+    rdfs:seeAlso <presets.ttl> .
+
+<urn:mod-cookbook:obsidian-b7000#clean>
+    a pset:Preset ;
+    lv2:appliesTo <urn:mod-cookbook:obsidian-b7000> ;
+    rdfs:label "Clean" ;
+    rdfs:seeAlso <presets.ttl> .
